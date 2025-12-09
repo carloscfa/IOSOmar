@@ -1,0 +1,57 @@
+//g: _generals
+"gOK" = "OK";
+"gErrorDescription" = "Something went wrong";
+
+//mvc: MainViewController
+"mvcTitle" = "Main";
+"mvc_internet_required" = "Internet connection\nis required";
+"mvc_internet_required.submit" = "Try again";
+"mvc_loading_init_data" = "No data\n\nTrying to fetch...";
+"mcv_delete_all_data" = "Delete all data\n(only Debug)";
+
+//svc: SearchViewController
+"svcTitle" = "Search actors";
+"svc_from_api.submit" = "Get data from server";
+"svc_header_results" = "Local results";
+"svc_ask_server.title" = "Try to ask to our server.\nTop blue access button";
+"svc_placeHolder_search" = "Search by name";
+
+//fcell: FilmCell
+"fcellEpisode" = "(Episode %@)";
+"fcellDirectedBy" = "Directed by %@";
+"fcellPublished" = "Published:";
+
+//pcell: PeopleCell
+"pcell_no_films" = "- No films -";
+"pcell_n_films" = "Participate in %d films";
+"pcell_need_download_n_films.description" = "Need to download %d films to show complete info.\n\nPlease check your conectivity";
+"pcell_need_download_n_films.submit" = "Download";
+
+//swAges:
+"swAges_unknow" = "Unknown Era";
+"swAges_bby" = "Before the Battle of Yavin";
+"swAges_aby" = "After the Battle of Yavin";
+"swAges_bfe" = "Before the Fall of the Empire";
+"swAges_afe" = "After the Fall of the Empire";
+
+//ape: _appearance_style:
+"apeSystem" = "System Appearance";
+"apeLight" = "Light Mode";
+"apeDark" = "Dark Mode";
+
+//al: _alerts
+"al_no_internet.title" = "❌ Not internet conection";
+"al_no_internet.description" = "Check your conectivity and try again";
+
+"al_min_search.title" = "⚠️ Not able to search";
+"al_min_search.description" = "Please check size of search text, should be more than %d characters";
+
+"al_no_results.title" = "No more results";
+"al_no_results.description" = "No more fetch results from server";
+
+// apiErrors:
+"apiError_title" = "Error on response";
+"apiError_invalidFormat" = "Invalid format";
+"apiError_emptyResponse" = "Empty response or not data";
+"apiError_not_intenet" = "Not internet conection";
+

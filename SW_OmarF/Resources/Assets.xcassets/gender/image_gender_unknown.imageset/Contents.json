@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "image_NO_gender.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
